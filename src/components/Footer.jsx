@@ -8,7 +8,7 @@ const Footer = () => {
         bottom: '0',
         width: '100%',
         background: "linear-gradient(45deg, rgb(245, 239, 249), rgb(207, 211, 236)"}}>
-            <p>Saurabh Patel • © 2024. All rights reserved.</p>
+            <p>Benjamin Jie • © 2025. All rights reserved.</p>
         </footer>
     );
 };
